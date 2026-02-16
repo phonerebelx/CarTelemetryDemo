@@ -1,42 +1,110 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="24dp"
-    android:gravity="center">
+    android:padding="16dp">
 
-    <TextView
-        android:id="@+id/titleText"
-        android:layout_width="wrap_content"
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Car Telemetry Demo"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        android:layout_marginBottom="32dp"/>
+        android:orientation="vertical">
 
-    <TextView
-        android:id="@+id/speedText"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Speed: -- km/h"
-        android:textSize="20sp"
-        android:layout_marginBottom="16dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Car Telemetry Trigger Demo"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="16dp"/>
 
-    <!-- NEW: Fuel display -->
-    <TextView
-        android:id="@+id/fuelText"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Fuel: -- %"
-        android:textSize="20sp"
-        android:layout_marginBottom="16dp"/>
+        <!-- Property Values -->
+        <TextView
+            android:id="@+id/ignitionText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ignition: --"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:background="#FFF3E0"/>
 
-    <TextView
-        android:id="@+id/resultText"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Decision: --"
-        android:textSize="20sp"
-        android:textColor="#FF0000"/>
-</LinearLayout>
+        <TextView
+            android:id="@+id/speedText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Speed: -- km/h"
+            android:textSize="16sp"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/gearText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gear: --"
+            android:textSize="16sp"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/fuelText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fuel: --%"
+            android:textSize="16sp"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/networkText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Network: --"
+            android:textSize="16sp"
+            android:padding="8dp"/>
+        <TextView
+            android:id="@+id/locationText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Location: --"
+            android:textSize="16sp"
+            android:padding="8dp"/>
+
+        <!-- Control Buttons -->
+        <Button
+            android:id="@+id/btnStartTimedCollection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start Timed Collection (10s intervals)"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/btnStopAll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Stop All Collections"
+            android:backgroundTint="#D32F2F"/>
+
+        <!-- Status Display -->
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Status: Initializing..."
+            android:textSize="14sp"
+            android:padding="8dp"
+            android:background="#F5F5F5"
+            android:layout_marginTop="16dp"
+            android:fontFamily="monospace"/>
+
+        <!-- Results -->
+        <TextView
+            android:id="@+id/resultText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Results will appear here"
+            android:textSize="14sp"
+            android:padding="8dp"
+            android:background="#E8F5E9"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+</ScrollView>
